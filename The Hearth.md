@@ -32,6 +32,7 @@ A collection of player resources for a Dolmenwood campaign that started in late 
 13. [[Dolmenwood/Chronicles/Session 13|Session 13]] - The Ruckus at the Dell
 14. [[Dolmenwood/Chronicles/Session 14|Session 14]] - Snails and Sorcery
 15. [[Session 15]] - The Nine Lives of Mogget Flippancy
+16. [[Session 16]] - Snail Trail
 # Player characters
 1. [[Bogfrink, Woodgrue Magician]]
 2. [[Drunker, Woodgrue Hunter]]
@@ -50,6 +51,7 @@ A collection of player resources for a Dolmenwood campaign that started in late 
 15. [[Dapple-of-Moon-on-Water, Elf Fighter]]
 16. [[Odell, Breggle Knight]]
 17. [[Hollb, Mossling Magician]]
+18. [[Lightly-Come-Softly, Elf Hunter]]
 ## The fallen
 1. [[Bredhr, Breggle Friar]] - inhaled poison but then burned to death
 2. [[Joremy, Human Fighter]] - bitten by a singing spider; went down dancing

@@ -40,7 +40,7 @@ _We tracked down Moggét easily enough from the sunbeams pouring down on him, de
 
 This may or may not have lead to them being somewhat distracted while taking their watch as we slept…  
   
-_Vessel Moggét touched by silken strands…Vessel Moggét wraps themselves up in webbing…Vessel Moggét refuses to call for help or wake anyone but Conchwin…creating illusions to try and escape…only rousing some other Vessels from struggle against the Giant Spiders…Vessel Nannigrew sets one on fire…Vessel Hollb gets wrapped…Vessel Moggét bitten, poisoned, deeply! _
+_Vessel Moggét touched by silken strands…Vessel Moggét wraps themselves up in webbing…Vessel Moggét refuses to call for help or wake anyone but Conchwin…creating illusions to try and escape…only rousing some other Vessels from struggle against the Giant Spiders…Vessel Nannigrew sets one on fire…Vessel Hollb gets wrapped…Vessel Moggét bitten, poisoned, deeply!_
 
 …We awoke to a scene of mild chaos, a trio of giant spiders having attacked the group. We swiftly put two of them asleep and unravelled the web threads from Hollb with our whistling as Smodri finished off the fleeing, flaming spider, but it seemed Moggét was very badly poisoned.  
   
